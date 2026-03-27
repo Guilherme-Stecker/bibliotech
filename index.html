@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header class="cabecalho">
+    <img src="assets/logo.png" alt="Bibliotech" class="logo">
+
+    <nav class="itens">
+        <a href="#books">Books</a>
+        <a href="#digital">Digital Collection</a>
+        <a href="#events">Events</a>
+        <a href="#services">Services</a>
+        <a href="#about">About us</a>
+    </nav>
+
+    <button class="botao">Member Login</button>
+</header>
+
+<section class="hero">
+    <h1>Your gateway to <br><span class="laranja">knowledge</span> and discovery.</h1>
+    <p>Access millions of books, journals, and digital media from anywhere</p>
+
+    <div class="container-busca">
+        <div class="busca">
+            <input type="text" placeholder="Search the catalog, authors, or ISBN..." class="campo-busca">
+            <button class="botao-busca">Explore Collection</button>
+        </div>
+    </div>
+</section>
+
+<section id="books" class="livros">
+    <div class="livros-topo">
+        <h2>New Arrivals</h2>
+        <a href="#" class="ver-todos">View All</a>
+    </div>
+
+    <div class="livros-container">
+
+        <div class="livro-card">
+            <img src="assets/book1.jpg" alt="The Midnight Library">
+            <h3>The Midnight Library</h3>
+            <p>Matt Haig</p>
+            <button class="botao-borrow">Borrow</button>
+        </div>
+
+        <div class="livro-card">
+            <img src="assets/book2.png" alt="Circe">
+            <h3>Circe</h3>
+            <p>Madeline Miller</p>
+            <button class="botao-borrow">Borrow</button>
+        </div>
+
+        <div class="livro-card">
+            <img src="assets/book3.jpg" alt="Cloud Cuckoo Land">
+            <h3>Cloud Cuckoo Land</h3>
+            <p>Anthony Doerr</p>
+            <button class="botao-borrow">Borrow</button>
+        </div>
+
+        <div class="livro-card">
+            <img src="assets/book4.jpg" alt="Seven Husbands">
+            <h3>The Seven Husbands of Evelyn Hugo</h3>
+            <p>Taylor Jenkins Reid</p>
+            <button class="botao-borrow">Borrow</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="events" class="eventos">
+    <div class="eventos-topo">
+        <div>
+            <span class="eventos-label">STAY CONNECTED</span>
+            <h2>Upcoming Events</h2>
+        </div>
+        <button class="botao-calendario">See Full Calendar</button>
+    </div>
+
+    <div class="eventos-grid">
+
+        <div class="evento-card">
+            <div class="evento-card-topo">
+                <div class="evento-data"><span>14</span><span>OCT</span></div>
+                <span>📅</span>
+            </div>
+            <h3>Afternoon Book Club</h3>
+            <p>Discussing "Tomorrow, and Tomorrow, and Tomorrow" in the Garden Room.</p>
+            <a href="#">Register →</a>
+        </div>
+
+        <div class="evento-card">
+            <div class="evento-card-topo">
+                <div class="evento-data"><span>18</span><span>OCT</span></div>
+                <span>🔖</span>
+            </div>
+            <h3>Children's Storytime</h3>
+            <p>Interactive reading and craft session for ages 3 to 7.</p>
+            <a href="#">Register →</a>
+        </div>
+
+        <div class="evento-card">
+            <div class="evento-card-topo">
+                <div class="evento-data"><span>22</span><span>OCT</span></div>
+                <span>🎙️</span>
+            </div>
+            <h3>Author Talk</h3>
+            <p>Discussion with a thriller writer.</p>
+            <a href="#">Register →</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="services" class="servicos">
+    <div class="servicos-cabecalho">
+        <h2>How We Can Help</h2>
+        <p>Modern tools and support to empower your learning.</p>
+    </div>
+
+    <div class="servicos-grid">
+        <div class="servico-item">
+            <div class="servico-icone">📱</div>
+            <h3>Digital Rentals</h3>
+            <p>Borrow eBooks and audiobooks.</p>
+        </div>
+
+        <div class="servico-item">
+            <div class="servico-icone">🏛️</div>
+            <h3>Study Rooms</h3>
+            <p>Private rooms with Wi-Fi.</p>
+        </div>
+
+        <div class="servico-item">
+            <div class="servico-icone">🔍</div>
+            <h3>Research Help</h3>
+            <p>Support from librarians.</p>
+        </div>
+    </div>
+</section>
+
+<footer id="about" class="rodape">
+    <div class="rodape-grid">
+
+        <div class="rodape-coluna">
+            <img src="assets/logo.png" class="rodape-logo-img">
+            <p>Modernizing the way we access knowledge.</p>
+        </div>
+
+        <div class="rodape-coluna">
+            <h4>Contact</h4>
+            <ul class="rodape-lista">
+                <li>📍 123 Library Way</li>
+                <li>📞 (555) 123-4567</li>
+                <li>✉️ hello@bibliotech.lib</li>
+            </ul>
+        </div>
+
+        <div class="rodape-coluna">
+            <h4>Hours</h4>
+            <ul class="rodape-lista rodape-horarios">
+                <li><span>Mon-Fri</span><span>9-9</span></li>
+                <li><span>Sat</span><span>10-6</span></li>
+                <li><span>Sun</span><span>12-5</span></li>
+            </ul>
+        </div>
+
+        <div class="rodape-coluna">
+            <h4>Links</h4>
+            <ul class="rodape-lista">
+                <li><a href="#">Renew</a></li>
+                <li><a href="#">Donate</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="rodape-copyright">
+        <p>© 2024 Bibliotech</p>
+    </div>
+</footer>
+
+</body>
+</html>
